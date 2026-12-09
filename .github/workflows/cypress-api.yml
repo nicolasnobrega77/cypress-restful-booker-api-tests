@@ -20,7 +20,7 @@ jobs:
       - run: npm test
       - name: Publicar evidências em falha
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: cypress-evidences
           path: cypress/screenshots
