@@ -1,0 +1,14 @@
+{
+  "name": "cypress-restful-booker-api-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Automação de testes da API pública RESTful Booker com Cypress",
+  "scripts": {
+    "test": "cypress run",
+    "test:smoke": "cypress run --spec cypress/e2e/01-smoke-and-auth.cy.js",
+    "open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^15.19.0"
+  }
+}
